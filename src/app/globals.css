@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-paper: #f4ede0;
+  --c-paper-2: #ebe2cf;
+  --c-ink: #1c1814;
+  --c-muted: #6b5d4a;
+  --c-rust: #9c3a1f;
+  --c-rust-tint: #f0d4c8;
+  --c-moss: #4a6b3a;
+  --c-moss-tint: #d4dec8;
+  --c-gold: #a87c1f;
+  --c-gold-tint: #ebe0c0;
+  --c-line: #c9bfa8;
+}
+
+body {
+  background-color: var(--c-paper);
+  color: var(--c-ink);
+  font-family: 'Inter Tight', sans-serif;
+}
+
+.font-display { font-family: 'Fraunces', serif; font-optical-sizing: auto; }
+.font-body { font-family: 'Inter Tight', sans-serif; }
+.font-mono { font-family: 'JetBrains Mono', monospace; }
+
+@keyframes slide-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.slide-up { animation: slide-up 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes pulse-ring {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(156, 58, 31, 0.3); }
+  50% { box-shadow: 0 0 0 6px rgba(156, 58, 31, 0); }
+}
+.pulse-ring { animation: pulse-ring 2s infinite; }

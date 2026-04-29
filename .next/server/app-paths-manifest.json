@@ -1,0 +1,7 @@
+{
+  "/api/auth/google/callback/route": "app/api/auth/google/callback/route.js",
+  "/page": "app/page.js",
+  "/api/parse/route": "app/api/parse/route.js",
+  "/api/auth/status/route": "app/api/auth/status/route.js",
+  "/api/calendar/sync/route": "app/api/calendar/sync/route.js"
+}
